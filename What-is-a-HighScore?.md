@@ -12,4 +12,4 @@ hs->AddScore(_name, _score);
 
 If you want to make sure the Scores loaded correctly, you can use ShowScores to print them in the debug console.
 
-hs->ShowScores()
+hs->ShowScores();
